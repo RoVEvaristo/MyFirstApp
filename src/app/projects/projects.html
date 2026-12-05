@@ -1,0 +1,12 @@
+<section>
+  <h2 class="section-title">Featured Projects</h2>
+  <ul>
+    @for (project of projects(); track project) {
+      <li>
+        <button type="button" class="project-btn" (click)="selectProject(project)">
+          {{ project }}
+        </button>
+      </li>
+    }
+  </ul>
+</section>
